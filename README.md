@@ -6,7 +6,7 @@ The project focuses on data cleaning, exploratory data analysis (EDA), and visua
 
 ---
 
-## 📌 Project Overview
+# 📌 Project Overview
 
 This project uses a Netflix titles dataset containing information about movies and TV shows available on Netflix.
 
